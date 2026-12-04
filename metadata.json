@@ -1,0 +1,6 @@
+{
+  "name": "MEMCORE — Edge Runtime & Memory Intelligence Lab",
+  "description": "Low-latency bytecode virtual machine featuring multi-generational automatic garbage collection, remembered set write barriers, first-fit heap allocator, and live heap visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
